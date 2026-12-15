@@ -1,0 +1,145 @@
+
+.calendar-page {
+  min-height: 100vh;
+  background-color: #0d141b;
+}
+
+.calendar-sidebar {
+  width: 245px;
+  min-width: 245px;
+  min-height: 100vh;
+  background-color: #101820;
+}
+
+.sidebar-link {
+  color: #aab5c0 !important;
+  padding: 10px !important;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background-color: #10B981;
+  color: white !important;
+}
+
+.calendar-main {
+  background-color: #0d141b;
+  min-width: 0;
+}
+
+.calendar-card {
+  background-color: #1a252e !important;
+  border: 1px solid #34434e !important;
+  border-radius: 12px !important;
+  color: white;
+}
+
+.calendar-card-header {
+  background-color: #1a252e !important;
+  border-bottom: 1px solid #34434e !important;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 7px;
+}
+
+.calendar-weekday {
+  color: #9caabd;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 12px;
+}
+
+.calendar-date {
+  min-height: 60px;
+  background-color: #1b2731;
+  border: 1px solid #35434e;
+  border-radius: 8px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+}
+
+.calendar-date:hover,
+.calendar-date.selected-date {
+  background-color: #078c69;
+  border-color: #10B981;
+}
+
+.calendar-date.other-month {
+  color: #65717e;
+}
+
+.calendar-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.event-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.song-dot {
+  background-color: #10B981;
+}
+
+.playlist-dot {
+  background-color: #20BCD0;
+}
+
+.calendar-arrow {
+  color: #10B981 !important;
+}
+
+.export-button {
+  background-color: #153d37 !important;
+  border: 1px solid #267b67 !important;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #35434e;
+  border-radius: 8px;
+  background-color: #1b2731;
+}
+
+.song-cover {
+  width: 45px;
+  height: 45px;
+  background-color: #087b66;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.activity-badge,
+.activity-time {
+  background-color: #174b43 !important;
+  color: #72e5bd !important;
+}
+
+.playlist-badge {
+  background-color: #263c4b !important;
+  color: #70d8df !important;
+}
+
+.activity-summary {
+  background-color: #293640;
+  padding: 12px;
+  border-radius: 8px;
+}
